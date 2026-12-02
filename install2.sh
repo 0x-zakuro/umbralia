@@ -5,6 +5,7 @@
 set -euo pipefail
 
 DOTFILES_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+TARGET_USER="$(id -un)"
 TARGET_HOME="$HOME"
 BACKUP_DIR="$HOME/.umbralia-backup-$(date +%Y%m%d-%H%M%S)"
 TOTAL_STEPS=8
@@ -106,6 +107,9 @@ ok "user configs in place"
 # ─────────────────────────────────────────────────────────────
 step 2 "System config → /etc"
 sudo cp -r "$DOTFILES_DIR/etc/." /etc/
+sudo sed -i "s/__USER__/$TARGET_USER/g" \
+  /etc/greetd/config.toml \
+  /etc/polkit-1/rules.d/49-noctalia-greeter.rules
 ok "/etc merged"
 
 info "enabling NVIDIA runtime power management…"

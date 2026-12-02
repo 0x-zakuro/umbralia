@@ -450,7 +450,7 @@ enabled = []
     name = "community"
 
 [shell]
-avatar_path = "/home/kuro/.config/wallpaper/avatar.jpg"
+avatar_path = "~/.config/wallpaper/avatar.jpg"
 button_borders = true
 card_borders = true
 circular_avatar = true
@@ -582,7 +582,7 @@ umbriel_overview_type_to_launch_enabled = true
     confirm_region = false
     copy_on_close = false
     copy_to_clipboard = true
-    directory = "/home/kuro/Pictures/Screenshots"
+    directory = "~/Pictures/Screenshots"
     filename_pattern = ""
     format = "png"
     freeze_screen = true
@@ -735,9 +735,9 @@ wallpaper_scheme = "dysfunctional"
     enable_community_templates = true
 
 [wallpaper]
-directory = "/home/kuro/.config/wallpaper/"
-directory_dark = "/home/kuro/.config/wallpaper/"
-directory_light = "/home/kuro/.config/wallpaper/"
+directory = "~/.config/wallpaper/"
+directory_dark = "~/.config/wallpaper/"
+directory_light = "~/.config/wallpaper/"
 edge_smoothness = 0.30000001192092896
 enabled = true
 fill_color = ""

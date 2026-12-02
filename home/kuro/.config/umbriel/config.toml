@@ -120,8 +120,8 @@ follows_mouse = "always"          # Focus the window under the pointer
 "Mod+F" = "spawn luciole"
 
 # Bottom row: scripts and wallpaper
-"Mod+Z" = "spawn foot -e /home/kuro/.config/scripts/noctalia-switcher.sh"
-"Mod+X" = "spawn foot -e /home/kuro/.config/scripts/umbriel-switcher.sh"
+"Mod+Z" = "spawn foot -e $HOME/.config/scripts/noctalia-switcher.sh"
+"Mod+X" = "spawn foot -e $HOME/.config/scripts/umbriel-switcher.sh"
 "Mod+C"       = { action = "spawn noctalia msg wallpaper-random" }
 "Mod+Shift+C" = { action = "spawn noctalia msg panel-toggle wallpaper" }
 

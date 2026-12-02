@@ -3,4 +3,4 @@ vt = 1
 
 [default_session]
 command = "start-umbriel"
-user = "kuro"
+user = "__USER__"

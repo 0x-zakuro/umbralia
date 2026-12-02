@@ -20,4 +20,7 @@ NEXT=$(( (CURRENT + 1) % COUNT ))
 
 cp "${CONFIGS[$NEXT]}" "$ACTIVE"
 echo "$NEXT" > "$STATE"
-echo "Switched to $(basename "${CONFIGS[$NEXT]}")"
+
+NAME=$(basename "${CONFIGS[$NEXT]}" .toml)
+echo "Switched to $NAME"
+notify-send "Umbriel" "Switched to $NAME config"

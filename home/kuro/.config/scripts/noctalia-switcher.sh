@@ -20,4 +20,7 @@ NEXT=$(( (CURRENT + 1) % COUNT ))
 
 cp "${LAYOUTS[$NEXT]}" "$ACTIVE"
 echo "$NEXT" > "$STATE"
-echo "Switched to $(basename "${LAYOUTS[$NEXT]}")"
+
+NAME=$(basename "${LAYOUTS[$NEXT]}" .toml)
+echo "Switched to $NAME"
+notify-send "Noctalia" "Switched to $NAME layout"

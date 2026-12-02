@@ -309,47 +309,39 @@ sunrise = ""
 sunset = ""
 
 [lockscreen]
-allow_empty_password = false
-blur_intensity = 0.29999998211860657
+blur_intensity = 0.29999999329447746
 blurred_desktop = true
-dnd = false
-edge_smoothness = 0.30000001192092896
-enabled = true
-fingerprint = true
-grace_period_seconds = 0
-lock_before_suspend = true
-monitors = []
-tint_color = "surface"
-tint_intensity = 0.30000001192092896
-transition = [ "fade", "wipe", "disc", "stripes", "zoom", "honeycomb", "vortex", "pixel", "diamond", "golden", "melt", "crt" ]
-transition_duration = 1500.0
-wallpaper = ""
 
 [lockscreen_widgets]
-enabled = false
+enabled = true
 schema_version = 2
-widget_order = [ "lockscreen-login-box@eDP-1" ]
+widget_order = [
+    "lockscreen-login-box@WL-1",
+    "lockscreen-login-box@eDP-1",
+    "lockscreen-widget-0000000000000001",
+    "lockscreen-widget-0000000000000002",
+    "lockscreen-widget-0000000000000003"
+]
 
     [lockscreen_widgets.grid]
-    cell_size = 16
+    cell_size = 8
     major_interval = 4
     visible = true
 
-    [lockscreen_widgets.widget."lockscreen-login-box@eDP-1"]
+    [lockscreen_widgets.widget."lockscreen-login-box@WL-1"]
     box_height = 196.0
     box_width = 810.0
-    cx = 1024.0
-    cy = 970.0000610351562
-    enabled = true
-    output = "eDP-1"
-    placement_height = 1152.0
-    placement_width = 2048.0
+    cx = 472.0
+    cy = 878.0
+    output = "WL-1"
+    placement_height = 1060.0
+    placement_width = 944.0
     rotation = 0.0
     type = "login_box"
 
-        [lockscreen_widgets.widget."lockscreen-login-box@eDP-1".settings]
+        [lockscreen_widgets.widget."lockscreen-login-box@WL-1".settings]
         background_color = "surface_container"
-        background_opacity = 0.88
+        background_opacity = 1.0
         background_radius = 12.0
         center_password_text = false
         input_opacity = 1.0
@@ -359,11 +351,88 @@ widget_order = [ "lockscreen-login-box@eDP-1" ]
         show_keyboard_layout = true
         show_login_button = true
         show_media = true
-        show_media_controls = true
-        show_password_reveal = true
         show_session_buttons = true
         show_unlock_hint = true
         show_weather = true
+
+    [lockscreen_widgets.widget."lockscreen-login-box@eDP-1"]
+    box_height = 70.0
+    box_width = 264.0
+    cx = 1024.0
+    cy = 1000.0
+    output = "eDP-1"
+    placement_height = 1152.0
+    placement_width = 2048.0
+    rotation = 0.0
+    type = "login_box"
+
+        [lockscreen_widgets.widget."lockscreen-login-box@eDP-1".settings]
+        background_color = "surface_container"
+        background_opacity = 0.0
+        background_radius = 12.0
+        center_password_text = true
+        input_opacity = 0.85
+        input_radius = 20.0
+        layout = "compact"
+        show_caps_lock = true
+        show_keyboard_layout = true
+        show_login_button = false
+        show_media = true
+        show_session_buttons = true
+        show_unlock_hint = false
+        show_weather = true
+
+    [lockscreen_widgets.widget.lockscreen-widget-0000000000000001]
+    box_height = 112.0
+    box_width = 256.0
+    cx = 1024.0
+    cy = 311.4667053222656
+    output = "eDP-1"
+    placement_height = 1152.0
+    placement_width = 2048.0
+    rotation = 0.0
+    type = "clock"
+
+        [lockscreen_widgets.widget.lockscreen-widget-0000000000000001.settings]
+        background = false
+        clock_style = "digital"
+        font_family = "Liberation Sans"
+        format = "{:%H:%M}"
+
+    [lockscreen_widgets.widget.lockscreen-widget-0000000000000002]
+    box_height = 40.0
+    box_width = 288.0
+    cx = 1024.0
+    cy = 1044.0
+    output = "eDP-1"
+    placement_height = 1152.0
+    placement_width = 2048.0
+    rotation = 0.0
+    type = "label"
+
+        [lockscreen_widgets.widget.lockscreen-widget-0000000000000002.settings]
+        background = false
+        background_color = "primary"
+        background_opacity = 0.0
+        background_radius = 18
+        font_family = "Liberation Sans"
+        opacity = 1.0
+        title = "Enter the password to continue "
+
+    [lockscreen_widgets.widget.lockscreen-widget-0000000000000003]
+    box_height = 24.0
+    box_width = 280.0
+    cx = 1024.0
+    cy = 221.86669921875
+    output = "eDP-1"
+    placement_height = 1152.0
+    placement_width = 2048.0
+    rotation = 0.0
+    type = "clock"
+
+        [lockscreen_widgets.widget.lockscreen-widget-0000000000000003.settings]
+        background = false
+        format = "{:%A %d %B %Y}"
 
 [nightlight]
 enabled = true
